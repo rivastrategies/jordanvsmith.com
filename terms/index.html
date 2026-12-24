@@ -1,72 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Terms Of Service | Jordan V. Smith</title>
-  <meta name="description" content="Terms Of Service for jordanvsmith.com, the static contact card for Jordan V. Smith.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms Of Service | Jordan Vincent Smith</title>
+  <meta name="description" content="Terms Of Service for jordanvsmith.com.">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .exec-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: 32px 56px;
+      align-items: end;
+    }
+    .portrait-frame {
+      border-radius: var(--radius-outer);
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-graphite);
+      max-width: 380px;
+      justify-self: end;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+    }
+    .portrait-frame img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .exec-action {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 22px;
+      border-radius: var(--radius-inner);
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      text-decoration: none;
+      color: var(--ink-dark);
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .exec-action:hover { border-color: var(--accent); background: var(--bg-stone); }
+    .exec-action strong { display: block; font-family: var(--font-display); font-weight: 500; font-size: 16px; }
+    .exec-action span { display: block; font-size: 14px; color: var(--ink-dark-muted); }
+    .exec-action-tag { font-size: 13px; font-weight: 500; color: var(--accent); white-space: nowrap; }
+    @media (max-width: 900px) {
+      .exec-hero-grid { grid-template-columns: 1fr; }
+      .portrait-frame { justify-self: start; max-width: 280px; }
+      .action-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jordan Vincent Smith",
+    "alternateName": "Jordan V. Smith",
+    "jobTitle": "Founder And Principal Strategist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Riva Strategies",
+      "url": "https://rivastrategies.com/"
+    },
+    "telephone": "+1-832-905-0570",
+    "url": "https://jordanvsmith.com/"
+  }
+  </script>
 </head>
-<body class="legal-page">
-  <div class="card legal">
-    <header class="legal-header">
-      <a class="skip-link" href="#main">Skip To Main Content</a>
-      <a class="back-link" href="/">Jordan V. Smith<span class="visually-hidden"> Home</span></a>
-    </header>
-    <main id="main" tabindex="-1" aria-labelledby="page-title">
-      <article>
-        <h1 id="page-title">Terms Of Service</h1>
-        <p class="effective">Last Updated: December 17, 2026</p>
-        <p>These Terms Of Service apply to jordanvsmith.com (the "Site"), a static informational contact card for Jordan V. Smith, Founder of Riva Strategies. The Site is hosted on GitHub Pages.</p>
-
-        <h2>Acceptance Of These Terms</h2>
-        <p>By using the Site, you agree to these Terms. If you do not agree, do not use the Site.</p>
-
-        <h2>Permitted Use</h2>
-        <p>You may use the Site to view Jordan V. Smith's public business contact information, save the contact card, and use the call, text, and email links. You may not misuse the Site, interfere with it, attempt to break its security, or use it in violation of the law.</p>
-        <p>The Site does not offer accounts, online ordering, payments, or marketing text messages. The Text link only opens the messaging app on your device.</p>
-
-        <h2>Intellectual Property</h2>
-        <p>The Site's text, layout, and portrait are owned by Jordan V. Smith or his licensors. The Riva Strategies name and logo are owned by Riva Strategies. You may download the vCard to save the contact. You may not copy the Site's design or branding for your own commercial use without permission.</p>
-
-        <h2>Third-Party Links And Services</h2>
-        <p>The Site links to other websites, including Riva Strategies and LinkedIn, and it opens the phone, messaging, and email apps on your device. Those services are not operated by this Site and have their own terms. GitHub Pages hosts the Site.</p>
-
-        <h2>Disclaimer</h2>
-        <p>The Site provides general contact information. It does not, by itself, create a client relationship. It is provided "as is" and "as available," without warranties of any kind, whether express or implied, including warranties of accuracy, merchantability, fitness for a particular purpose, and non-infringement, to the fullest extent the law allows. Contact details can change.</p>
-
-        <h2>Limitation Of Liability</h2>
-        <p>To the fullest extent the law allows, Jordan V. Smith and Riva Strategies are not liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, profits, or goodwill, arising from your use of the Site or from a third-party website or device app the Site opens.</p>
-
-        <h2>Governing Law</h2>
-        <p>These Terms are governed by the laws of the State of Texas and the applicable laws of the United States, without regard to conflict-of-law rules.</p>
-
-        <h2>Changes To These Terms</h2>
-        <p>These Terms may be updated from time to time. The Last Updated date above will change when they are. Continued use of the Site after an update means you accept the updated Terms.</p>
-
-        <h2>Contact</h2>
-        <address>
-          <p>Jordan V. Smith<br>Riva Strategies</p>
-          <ul>
-            <li><a href="tel:8323884600">Phone: (832) 388-4600</a></li>
-            <li><a href="sms:8323884600">Text: (832) 388-4600</a></li>
-            <li><a href="tel:8329050570">Office: (832) 905-0570</a></li>
-            <li><a href="mailto:rivastrategies@gmail.com">Email: rivastrategies@gmail.com</a></li>
-            <li><a href="https://rivastrategies.com">Riva Strategies</a></li>
-          </ul>
-        </address>
-        <div class="logo">
-          <img src="/assets/riva-logo.png" alt="Riva Strategies logo">
-        </div>
-      </article>
-    </main>
-  </div>
-  <footer class="site-footer">
-    <nav aria-label="Legal">
-      <a href="/privacy-policy/">Privacy Policy</a>
-      <a href="/terms/" aria-current="page">Terms Of Service</a>
-      <a href="/accessibility/">Accessibility Statement</a>
+<body>
+  <a class="skip-link" href="#main">Skip To Main Content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="/" aria-label="Jordan Vincent Smith Executive Card">
+        <img class="brand-logo" src="/assets/img/riva-logo-twotone-dark.png" alt="Riva Strategies" width="136" height="34">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Jordan V. Smith</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#connect">Direct Contact</a>
+        <a href="#ventures">Riva Ecosystem</a>
+        <a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost-dark" href="tel:+18329050570">832-905-0570</a>
+        <a class="btn btn-primary" href="/jordan.vcf" download>Save Contact</a>
+      </div>
+      <button type="button" class="mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </header>
+  <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+    <nav aria-label="Mobile Navigation">
+      <a href="/">Executive Card</a>
+      <a href="#connect">Direct Contact</a>
+      <a href="#ventures">Riva Ecosystem</a>
+      <a href="/jordan.vcf" download>Save Contact</a>
+      <a href="tel:+18329050570">Call Office</a>
+      <a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a>
     </nav>
+  </div>
+
+  <main id="main" tabindex="-1">
+    
+    <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>Terms Of Service</span></nav><h1>Terms Of Service</h1><p>Last updated December 24, 2026. Applies to jordanvsmith.com.</p></div></section>
+    <section class="section section-light"><div class="wrap prose">
+      <h2>Use Of This Site</h2>
+      <p>This website provides executive contact information and links to Riva Strategies properties for informational convenience. Using this site does not establish a client relationship without a written agreement.</p>
+      <h2>Contact</h2>
+      <p>Questions regarding these terms may be sent to <a href="mailto:growth@rivastrategies.com">growth@rivastrategies.com</a> or <a href="tel:+18329050570">832-905-0570</a>.</p>
+    </div></section>
+  
+  </main>
+
+  
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid" style="grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));">
+        <div>
+          <a class="brand-link" href="/" aria-label="Riva Strategies">
+            <img class="brand-logo" src="/assets/img/riva-logo-twotone-dark.png" alt="Riva Strategies" width="136" height="34">
+          </a>
+          <p style="margin:16px 0 8px;font-size:14px;color:var(--ink-light-muted);max-width:38ch;">
+            Jordan Vincent Smith, Founder And Principal Strategist, Riva Strategies. Building Brands. Building Systems. Building Momentum.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Riva Ecosystem</h3>
+          <ul>
+            <li><a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a></li>
+            <li><a href="https://rivahospitalitypartners.com/" target="_blank" rel="noopener">Riva Hospitality Partners</a></li>
+            <li><a href="https://rivastrategies.com/riva-pr/" target="_blank" rel="noopener">RivaPR</a></li>
+            <li><a href="https://rivastrategies.com/rivaaio/" target="_blank" rel="noopener">RivaAIO</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Compliance</h3>
+          <ul>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms Of Service</a></li>
+            <li><a href="/accessibility/">Accessibility Statement</a></li>
+            <li><a href="#privacy" data-open-consent>Privacy Preferences</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Built By Riva Strategies. Texas Service-Area Practice.</span>
+        <div class="footer-legal-links">
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/terms/">Terms Of Service</a>
+          <a href="/accessibility/">Accessibility</a>
+        </div>
+      </div>
+    </div>
   </footer>
+  <script src="/assets/consent.js" defer></script>
+  
 </body>
 </html>
