@@ -1,71 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accessibility Statement | Jordan V. Smith</title>
-  <meta name="description" content="Accessibility Statement for jordanvsmith.com. The site targets WCAG 2.1 Level AA and was reviewed on December 17, 2026.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility Statement | Jordan Vincent Smith</title>
+  <meta name="description" content="Accessibility Statement for jordanvsmith.com targeting WCAG 2.1 Level AA.">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .exec-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: 32px 56px;
+      align-items: end;
+    }
+    .portrait-frame {
+      border-radius: var(--radius-outer);
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-graphite);
+      max-width: 380px;
+      justify-self: end;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+    }
+    .portrait-frame img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .exec-action {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 22px;
+      border-radius: var(--radius-inner);
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      text-decoration: none;
+      color: var(--ink-dark);
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .exec-action:hover { border-color: var(--accent); background: var(--bg-stone); }
+    .exec-action strong { display: block; font-family: var(--font-display); font-weight: 500; font-size: 16px; }
+    .exec-action span { display: block; font-size: 14px; color: var(--ink-dark-muted); }
+    .exec-action-tag { font-size: 13px; font-weight: 500; color: var(--accent); white-space: nowrap; }
+    @media (max-width: 900px) {
+      .exec-hero-grid { grid-template-columns: 1fr; }
+      .portrait-frame { justify-self: start; max-width: 280px; }
+      .action-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jordan Vincent Smith",
+    "alternateName": "Jordan V. Smith",
+    "jobTitle": "Founder And Principal Strategist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Riva Strategies",
+      "url": "https://rivastrategies.com/"
+    },
+    "telephone": "+1-832-905-0570",
+    "url": "https://jordanvsmith.com/"
+  }
+  </script>
 </head>
-<body class="legal-page">
-  <div class="card legal">
-    <header class="legal-header">
-      <a class="skip-link" href="#main">Skip To Main Content</a>
-      <a class="back-link" href="/">Jordan V. Smith<span class="visually-hidden"> Home</span></a>
-    </header>
-    <main id="main" tabindex="-1" aria-labelledby="page-title">
-      <article>
-        <h1 id="page-title">Accessibility Statement</h1>
-        <p class="effective">Reviewed: December 17, 2026</p>
-        <p>Jordan V. Smith is committed to making jordanvsmith.com usable for the widest possible audience, including people who use keyboards, screen readers, zoom, and other assistive technologies. This Site is a static informational contact card hosted on GitHub Pages.</p>
-
-        <h2>Target Standard</h2>
-        <p>This Site aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA.</p>
-
-        <h2>Measures</h2>
-        <ul>
-          <li>Pages identify their language and use one main landmark, with a header, navigation, and a footer.</li>
-          <li>A "Skip To Main Content" link is the first stop for keyboard users.</li>
-          <li>Images have text alternatives, and contact actions are text links rather than icon-only controls.</li>
-          <li>Keyboard focus is visible, and the Site does not trap the keyboard.</li>
-          <li>Text and controls can be resized, zoom is not disabled, and pages reflow on a narrow screen.</li>
-          <li>The Site does not autoplay media and does not load analytics, advertising pixels, or other third-party widgets.</li>
-        </ul>
-
-        <h2>Known Limitations</h2>
-        <ul>
-          <li>Linked websites, including Riva Strategies and LinkedIn, are outside this Site and follow their own accessibility practices.</li>
-          <li>Call, Text, and Email open apps on your device. Those apps behave according to the device.</li>
-          <li>The downloadable vCard is a contact file, not a web page.</li>
-        </ul>
-
-        <h2>Feedback And Contact</h2>
-        <p>If you have trouble using any part of this Site, contact Jordan V. Smith and describe the page and what went wrong. He is committed to responding to accessibility requests, providing the information you need in a way that works for you, and fixing barriers on this Site.</p>
-        <address>
-          <p>Jordan V. Smith<br>Riva Strategies</p>
-          <ul>
-            <li><a href="mailto:rivastrategies@gmail.com">Email: rivastrategies@gmail.com</a></li>
-            <li><a href="tel:8323884600">Phone: (832) 388-4600</a></li>
-            <li><a href="sms:8323884600">Text: (832) 388-4600</a></li>
-            <li><a href="tel:8329050570">Office: (832) 905-0570</a></li>
-            <li><a href="https://rivastrategies.com">Riva Strategies</a></li>
-          </ul>
-        </address>
-
-        <h2>Review</h2>
-        <p>This statement was reviewed on December 17, 2026.</p>
-        <div class="logo">
-          <img src="/assets/riva-logo.png" alt="Riva Strategies logo">
-        </div>
-      </article>
-    </main>
-  </div>
-  <footer class="site-footer">
-    <nav aria-label="Legal">
-      <a href="/privacy-policy/">Privacy Policy</a>
-      <a href="/terms/">Terms Of Service</a>
-      <a href="/accessibility/" aria-current="page">Accessibility Statement</a>
+<body>
+  <a class="skip-link" href="#main">Skip To Main Content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="/" aria-label="Jordan Vincent Smith Executive Card">
+        <img class="brand-logo" src="/assets/img/riva-logo-twotone-dark.png" alt="Riva Strategies" width="136" height="34">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Jordan V. Smith</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#connect">Direct Contact</a>
+        <a href="#ventures">Riva Ecosystem</a>
+        <a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost-dark" href="tel:+18329050570">832-905-0570</a>
+        <a class="btn btn-primary" href="/jordan.vcf" download>Save Contact</a>
+      </div>
+      <button type="button" class="mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </header>
+  <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+    <nav aria-label="Mobile Navigation">
+      <a href="/">Executive Card</a>
+      <a href="#connect">Direct Contact</a>
+      <a href="#ventures">Riva Ecosystem</a>
+      <a href="/jordan.vcf" download>Save Contact</a>
+      <a href="tel:+18329050570">Call Office</a>
+      <a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a>
     </nav>
+  </div>
+
+  <main id="main" tabindex="-1">
+    
+    <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>Accessibility Statement</span></nav><h1>Accessibility Statement</h1><p>Reviewed December 24, 2026. Targeting WCAG 2.1 Level AA conformance.</p></div></section>
+    <section class="section section-light"><div class="wrap prose">
+      <h2>Accessibility Commitment</h2>
+      <p>jordanvsmith.com is built to meet Web Content Accessibility Guidelines (WCAG) 2.1 Level AA, including keyboard navigation, skip links, accessible contrast, descriptive alt text, and reduced-motion support.</p>
+      <h2>Report A Barrier</h2>
+      <p>To report an accessibility issue, email <a href="mailto:growth@rivastrategies.com">growth@rivastrategies.com</a> or call <a href="tel:+18329050570">832-905-0570</a>.</p>
+    </div></section>
+  
+  </main>
+
+  
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid" style="grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));">
+        <div>
+          <a class="brand-link" href="/" aria-label="Riva Strategies">
+            <img class="brand-logo" src="/assets/img/riva-logo-twotone-dark.png" alt="Riva Strategies" width="136" height="34">
+          </a>
+          <p style="margin:16px 0 8px;font-size:14px;color:var(--ink-light-muted);max-width:38ch;">
+            Jordan Vincent Smith, Founder And Principal Strategist, Riva Strategies. Building Brands. Building Systems. Building Momentum.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Riva Ecosystem</h3>
+          <ul>
+            <li><a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a></li>
+            <li><a href="https://rivahospitalitypartners.com/" target="_blank" rel="noopener">Riva Hospitality Partners</a></li>
+            <li><a href="https://rivastrategies.com/riva-pr/" target="_blank" rel="noopener">RivaPR</a></li>
+            <li><a href="https://rivastrategies.com/rivaaio/" target="_blank" rel="noopener">RivaAIO</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Compliance</h3>
+          <ul>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms Of Service</a></li>
+            <li><a href="/accessibility/">Accessibility Statement</a></li>
+            <li><a href="#privacy" data-open-consent>Privacy Preferences</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Built By Riva Strategies. Texas Service-Area Practice.</span>
+        <div class="footer-legal-links">
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/terms/">Terms Of Service</a>
+          <a href="/accessibility/">Accessibility</a>
+        </div>
+      </div>
+    </div>
   </footer>
+  <script src="/assets/consent.js" defer></script>
+  
 </body>
 </html>

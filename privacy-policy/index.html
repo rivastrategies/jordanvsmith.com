@@ -1,82 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy | Jordan V. Smith</title>
-  <meta name="description" content="Privacy Policy for jordanvsmith.com, a static contact card hosted on GitHub Pages with no analytics, advertising pixels, cookies, or contact forms.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Jordan Vincent Smith</title>
+  <meta name="description" content="Privacy Policy for jordanvsmith.com, the executive contact card for Jordan Vincent Smith.">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .exec-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: 32px 56px;
+      align-items: end;
+    }
+    .portrait-frame {
+      border-radius: var(--radius-outer);
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-graphite);
+      max-width: 380px;
+      justify-self: end;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+    }
+    .portrait-frame img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .exec-action {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 22px;
+      border-radius: var(--radius-inner);
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      text-decoration: none;
+      color: var(--ink-dark);
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+    .exec-action:hover { border-color: var(--accent); background: var(--bg-stone); }
+    .exec-action strong { display: block; font-family: var(--font-display); font-weight: 500; font-size: 16px; }
+    .exec-action span { display: block; font-size: 14px; color: var(--ink-dark-muted); }
+    .exec-action-tag { font-size: 13px; font-weight: 500; color: var(--accent); white-space: nowrap; }
+    @media (max-width: 900px) {
+      .exec-hero-grid { grid-template-columns: 1fr; }
+      .portrait-frame { justify-self: start; max-width: 280px; }
+      .action-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jordan Vincent Smith",
+    "alternateName": "Jordan V. Smith",
+    "jobTitle": "Founder And Principal Strategist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Riva Strategies",
+      "url": "https://rivastrategies.com/"
+    },
+    "telephone": "+1-832-905-0570",
+    "url": "https://jordanvsmith.com/"
+  }
+  </script>
 </head>
-<body class="legal-page">
-  <div class="card legal">
-    <header class="legal-header">
-      <a class="skip-link" href="#main">Skip To Main Content</a>
-      <a class="back-link" href="/">Jordan V. Smith<span class="visually-hidden"> Home</span></a>
-    </header>
-    <main id="main" tabindex="-1" aria-labelledby="page-title">
-      <article>
-        <h1 id="page-title">Privacy Policy</h1>
-        <p class="effective">Effective Date: December 17, 2026</p>
-        <p>This Privacy Policy describes jordanvsmith.com (the "Site"), a static informational contact card for Jordan V. Smith, Founder of Riva Strategies. The Site is hosted on GitHub Pages. It uses no analytics, no advertising pixels, no cookies, and no contact forms.</p>
-
-        <h2>Information This Site Collects</h2>
-        <p>The Site does not collect your name, email address, phone number, or other personal information. There is no contact form, no account, and no booking or payment tool.</p>
-        <p>The buttons on the home page open tools on your own device:</p>
-        <ul>
-          <li>Save Contact downloads a vCard with Jordan V. Smith's public business details: name, role at Riva Strategies, phone numbers, email address, and website.</li>
-          <li>Call, Text, and Call Office open your phone or messaging app. The Site does not receive or record those calls or messages, and it does not use call tracking.</li>
-          <li>Email opens your email app addressed to rivastrategies@gmail.com. The Site does not receive the message.</li>
-          <li>View Riva Strategies and LinkedIn are ordinary links. Those websites open only if you choose them.</li>
-        </ul>
-
-        <h2>Cookies, Analytics, And Advertising</h2>
-        <p>The Site does not set cookies and does not use local storage or similar technologies. It does not use Google Analytics, Google Tag Manager, Google Ads, Meta Pixel, Metricool, Microsoft Clarity, Hotjar, or any other analytics, session-replay, or advertising tool.</p>
-        <p>Because nothing non-essential is loaded, the Site does not show a cookie banner. There is no advertising to opt out of, and a browser Global Privacy Control signal has no sale or sharing to decline. The Site does not sell personal information and does not share it for targeted advertising.</p>
-
-        <h2>Hosting</h2>
-        <p>GitHub Pages hosts and delivers the Site's files. Like other web hosts, GitHub may process technical connection data, such as IP address, browser type, and the page requested, to operate and protect the service. That processing is described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. This Site does not add analytics or advertising on top of that hosting.</p>
-
-        <h2>How Information Is Used And Shared</h2>
-        <p>Jordan V. Smith does not use this Site to collect visitor profiles, and he does not sell or rent personal information from it. No form processor, CRM, or advertising partner receives information from the Site, because the Site does not collect it.</p>
-
-        <h2>Links To Other Websites</h2>
-        <p>Riva Strategies and LinkedIn have their own privacy practices. This policy applies only to jordanvsmith.com.</p>
-
-        <h2>Children's Privacy</h2>
-        <p>The Site is not directed to children under 13, and it does not knowingly collect personal information from children.</p>
-
-        <h2>Retention And Security</h2>
-        <p>The Site does not store visitor submissions, because there are none. Pages are static files served over HTTPS by GitHub Pages.</p>
-
-        <h2>Your Requests</h2>
-        <p>If you have a privacy question, or you believe information about you is being processed in connection with the Site, contact Jordan V. Smith using the details below. You may ask what is held and request a correction or deletion. Because the Site does not collect visitor personal information through forms, cookies, or analytics, there is typically no visitor profile to provide, correct, or delete.</p>
-
-        <h2>Changes To This Policy</h2>
-        <p>If this policy changes, the Effective Date above will be updated. The current version is published at this page.</p>
-
-        <h2>Contact</h2>
-        <address>
-          <p>Jordan V. Smith<br>Riva Strategies</p>
-          <ul>
-            <li><a href="tel:8323884600">Phone: (832) 388-4600</a></li>
-            <li><a href="sms:8323884600">Text: (832) 388-4600</a></li>
-            <li><a href="tel:8329050570">Office: (832) 905-0570</a></li>
-            <li><a href="mailto:rivastrategies@gmail.com">Email: rivastrategies@gmail.com</a></li>
-            <li><a href="https://rivastrategies.com">Riva Strategies</a></li>
-          </ul>
-        </address>
-        <div class="logo">
-          <img src="/assets/riva-logo.png" alt="Riva Strategies logo">
-        </div>
-      </article>
-    </main>
-  </div>
-  <footer class="site-footer">
-    <nav aria-label="Legal">
-      <a href="/privacy-policy/" aria-current="page">Privacy Policy</a>
-      <a href="/terms/">Terms Of Service</a>
-      <a href="/accessibility/">Accessibility Statement</a>
+<body>
+  <a class="skip-link" href="#main">Skip To Main Content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="/" aria-label="Jordan Vincent Smith Executive Card">
+        <img class="brand-logo" src="/assets/img/riva-logo-twotone-dark.png" alt="Riva Strategies" width="136" height="34">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Jordan V. Smith</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#connect">Direct Contact</a>
+        <a href="#ventures">Riva Ecosystem</a>
+        <a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost-dark" href="tel:+18329050570">832-905-0570</a>
+        <a class="btn btn-primary" href="/jordan.vcf" download>Save Contact</a>
+      </div>
+      <button type="button" class="mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </header>
+  <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+    <nav aria-label="Mobile Navigation">
+      <a href="/">Executive Card</a>
+      <a href="#connect">Direct Contact</a>
+      <a href="#ventures">Riva Ecosystem</a>
+      <a href="/jordan.vcf" download>Save Contact</a>
+      <a href="tel:+18329050570">Call Office</a>
+      <a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a>
     </nav>
+  </div>
+
+  <main id="main" tabindex="-1">
+    
+    <section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>Privacy Policy</span></nav><h1>Privacy Policy</h1><p>Effective December 24, 2026. Applies to jordanvsmith.com.</p></div></section>
+    <section class="section section-light"><div class="wrap prose">
+      <h2>Overview</h2>
+      <p>This website is an executive contact card for Jordan Vincent Smith, Founder And Principal Strategist at Riva Strategies. It does not require account registration and does not load non-essential analytics or advertising scripts without your explicit consent.</p>
+      <h2>Consent-Gated Analytics</h2>
+      <p>No non-essential trackers fire unless you select Accept in the cookie preferences banner. Selecting Decline or enabling Global Privacy Control keeps non-essential tracking disabled.</p>
+      <h2>Contact</h2>
+      <p>Privacy questions may be sent to <a href="mailto:growth@rivastrategies.com">growth@rivastrategies.com</a> or by phone at <a href="tel:+18329050570">832-905-0570</a>.</p>
+    </div></section>
+  
+  </main>
+
+  
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid" style="grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));">
+        <div>
+          <a class="brand-link" href="/" aria-label="Riva Strategies">
+            <img class="brand-logo" src="/assets/img/riva-logo-twotone-dark.png" alt="Riva Strategies" width="136" height="34">
+          </a>
+          <p style="margin:16px 0 8px;font-size:14px;color:var(--ink-light-muted);max-width:38ch;">
+            Jordan Vincent Smith, Founder And Principal Strategist, Riva Strategies. Building Brands. Building Systems. Building Momentum.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Riva Ecosystem</h3>
+          <ul>
+            <li><a href="https://rivastrategies.com/" target="_blank" rel="noopener">Riva Strategies</a></li>
+            <li><a href="https://rivahospitalitypartners.com/" target="_blank" rel="noopener">Riva Hospitality Partners</a></li>
+            <li><a href="https://rivastrategies.com/riva-pr/" target="_blank" rel="noopener">RivaPR</a></li>
+            <li><a href="https://rivastrategies.com/rivaaio/" target="_blank" rel="noopener">RivaAIO</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Compliance</h3>
+          <ul>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms Of Service</a></li>
+            <li><a href="/accessibility/">Accessibility Statement</a></li>
+            <li><a href="#privacy" data-open-consent>Privacy Preferences</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Built By Riva Strategies. Texas Service-Area Practice.</span>
+        <div class="footer-legal-links">
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/terms/">Terms Of Service</a>
+          <a href="/accessibility/">Accessibility</a>
+        </div>
+      </div>
+    </div>
   </footer>
+  <script src="/assets/consent.js" defer></script>
+  
 </body>
 </html>
